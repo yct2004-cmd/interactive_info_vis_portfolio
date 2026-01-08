@@ -1,14 +1,11 @@
-# INFO 474: Interactive Info Visualization
+# INFO 340: Interactive Information Visualization Portfolio
 
-This repository has been updated to develop and deliver Homework #4 for INTO 474 @ UW, Autumn 2025. See more details in Canvas.
-
-This repo provides a tabbed gallery that lazy-loads p5 sketches (instance-mode) so you can organize multiple sketches in one page without them interfering.
-
+This repository contains an interactive portfolio of information visualization sketches using p5.js. It provides a tabbed gallery that lazy-loads p5 sketches (instance-mode) so you can organize multiple sketches in one page without them interfering.
 
 Files & layout
 - `index.html` — main page with tabs and per-tab containers.
 - `script.js` — tab/sketch loader (lazy-loads scripts, attaches canvases, resizes on tab switches).
-- `sketches/sketch1.js`..`sketches/sketch11.js` — sketches in p5 instance mode, registered with the loader.
+- `sketches/sketch1.js`..`sketches/sketch14.js` — sketches in p5 instance mode, registered with the loader.
 - `sketches/sketch2.js`, `sketches/sketch3.js`, and `sketches/sketch4.js` are for each student to submit their homework.
 - `style.css` — visual styles for the tabs and containers.
 - `images/` — place evolution/iteration images here (see `images/README.md`).
